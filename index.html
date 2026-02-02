@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SportsPing — Discover Sports in Accra</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <h1>SportsPing</h1>
+    <a href="#signup" class="btn-outline">Tester Access</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div>
+      <h2>Find Sports Venues, Gear & Communities in Accra</h2>
+      <p>
+        SportsPing helps you discover preferred sports centers, gear rentals and 
+        sports communities across Accra.
+        Currently in beta — join early access.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#features" class="btn">See Features</a>
+        <a href="#signup" class="btn-outline">Join Beta</a>
+      </div>
+    </div>
+
+    <div class="card status-card">
+      <h3>🚧 Platform Status</h3>
+      <ul>
+        <li>Core app under development</li>
+        <li>Accra venue database in progress</li>
+        <li>Limited tester onboarding</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <h3>What SportsPing Will Offer</h3>
+
+    <div class="grid-3">
+      <div class="card">
+        <h4>Venue Discovery</h4>
+        <p>
+          Find tennis courts, golf courses, football fields, basketball courts,
+          swimming pools, run clubs and similar venues across Accra.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>Gear & Rentals</h4>
+        <p>
+          Locate sports shops and rental providers for equipment and training gear.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>Events & Community</h4>
+        <p>
+          Discover local tournaments, training groups,
+          coaches and sports communities.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h3>Featured Accra Sports Venues (Pilot Data)</h3>
+
+    <div class="grid-3">
+
+      <div class="card">
+        <h4>Accra Lawn Tennis Club</h4>
+        <p>Cantonments — Tennis courts, coaching, tournaments.</p>
+      </div>
+
+      <div class="card">
+        <h4>Legon Sports Stadium</h4>
+        <p>University of Ghana — Track, football, multi-sport.</p>
+      </div>
+
+      <div class="card">
+        <h4>Lizzy Sports Complex</h4>
+        <p>East Legon — Football pitches and training grounds.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <h3>Accra Sports Map Preview</h3>
+    <p>We are mapping sports facilities across Accra — tennis, golf, football, and more.</p>
+
+    <div class="map-box">
+      <iframe
+        src="https://maps.google.com/maps?q=accra&t=&z=12&ie=UTF8&iwloc=&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<section id="signup" class="section alt">
+  <div class="container signup-box">
+
+    <h3>Join the SportsPing Beta Tester List</h3>
+    <p>Get early access invites and feature updates.</p>
+
+   <form id="signupForm">
+  <input type="text" id="invite" placeholder="Pilot invite code" required />
+  <input type="email" id="email" placeholder="Enter your email" required />
+  <button type="submit" class="btn">Join Beta</button>
+</form>
+
+
+    <p id="result"></p>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container footer">
+    <p>© 2025 SportsPing — Built for Sports Accessibilty</p>
+    <div>
+      <span>Contact</span>
+      <span>Privacy</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
